@@ -1,3 +1,4 @@
 hola mundo
 esta es mi primerta pueba usando git
 En este taller vamos a practicar mas sobre git y sus funciones
+Practicamos como agregar comentarios y a modificar nuestro archivo
