@@ -1,2 +1,3 @@
 hola mundo
 esta es mi primerta pueba usando git
+En este taller vamos a practicar mas sobre git y sus funciones
